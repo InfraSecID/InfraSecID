@@ -94,7 +94,7 @@ I’m a software engineer focused on building reliable systems, automating cloud
 
 ## Let's Collaborate!
 
-Saya menerima pekerjaan secara freelance, kontrak, ataupun jarak jauh sebagai DevOps Engineer, Linux System Administrator, AI Engineer, dan Front End Developer.
+I accept freelance, contract, or remote work as a DevOps Engineer, Linux System Administrator, AI Engineer, and Front End Developer.
 
 I’m open to collaboration on open-source projects, AI research, and DevOps automation. Let’s build something impactful together.
 
